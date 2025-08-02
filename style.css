@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    background-color: #222 !important;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: none;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nav-logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fffefe;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color: #ccc;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #fff;
+}
+.home {
+    background: linear-gradient(135deg, #7f53ac, #647dee);
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem;
+    min-height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.home-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.home-content .highlight {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.home-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #7f53ac;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background-color: #ffd700;
+    color: #222;
+}
+
+.about {
+    background-color: #ffffff;
+    padding: 2rem 1rem;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    padding: 2rem;
+    background-color: #f9f9f9;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.about-content h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1.2rem;
+    position: relative;
+}
+
+.about-content h3 {
+    font-size: 1.6rem;
+    color: #7f53ac;
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.about-content ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0 auto 1.5rem;
+    text-align: left;
+    max-width: 700px;
+}
+
+.about-content ul li {
+    background-color: #eaeaea;
+    margin: 0.4rem 0;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #333;
+    transition: background 0.3s ease;
+}
+
+.about-content ul li:hover {
+    background-color: #ddd;
+}
+
+.about-columns {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+    justify-content: space-between;
+}
+
+.column {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.column h3 {
+    color: #7f53ac;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #7f53ac;
+    padding-bottom: 0.5rem;
+}
+
+.column ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    max-width: none;
+}
+
+.column ul li {
+    background-color: #f8f9fa;
+    margin: 0.5rem 0;
+    padding: 0.8rem;
+    border-radius: 6px;
+    border-left: 3px solid #7f53ac;
+    font-size: 0.95rem;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.column ul li:hover {
+    background-color: #e9ecef;
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .about-columns {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .column {
+        margin-bottom: 1rem;
+    }
+}
+
+
+/* .skills {
+    padding: 20px;
+}
+
+.skills h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #333;
+    display: inline-block;
+}
+
+.skills ul {
+    list-style-type: circle;
+    margin-left: 20px;
+}
+
+.skills li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.skills li strong {
+    font-weight: bold;
+}
+ */
+
+ 
+.card, .projects-content, .contact .content {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background-color: #eaf2f8;
+    margin: 0.5rem 0;
+    padding: 1rem;
+    border-radius: 12px;
+    font-size: 1.1rem;
+}
+
+.project-card {
+    background-color: #f8f9fa;
+    border-left: 5px solid #3498db;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+    color: #2980b9;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.tech-stack {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+.project-date {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    margin-bottom: 1rem;
+}
+
+.project-card ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+}
+
+.contact .content p {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.contact-info {
+    list-style: none;
+    text-align: center;
+}
+
+.contact-info li {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+.contact-info a {
+    color: #2980b9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #1abc9c;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    h2 {
+        font-size: 2rem;
+    }
+
+    .card, .projects-content, .contact .content {
+        margin: 1.5rem 1rem;
+        padding: 1.5rem;
+    }
+
+    .project-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .skills li {
+        font-size: 1rem;
+    }
+}
+
+/* .footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+} */
+/* 
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+} */
+
